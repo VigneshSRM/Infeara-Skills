@@ -1,6 +1,8 @@
 # Infeara Agent Skills for Claude
 
-22 Claude Agent Skills (Agent Skills open standard) covering Infeara's executive, go-to-market, finance, technology, operations, audit, security, legal, and content functions.
+**Infeara Technologies** — managed IT, cybersecurity, cloud and datacenter services from Chennai, Tamil Nadu, India · [www.infeara.com](https://www.infeara.com)
+
+22 Claude Agent Skills (Agent Skills open standard) covering Infeara's executive, go-to-market, finance, technology, operations, audit, security, legal, and content functions. Every skill embeds a `## Company Context` section, so it stays factually correct about the company even when installed standalone into another project.
 
 Each skill is a folder containing a `SKILL.md` with YAML frontmatter (`name` + `description`) and a focused playbook. Claude auto-discovers skills by matching the `description` against the user's request — no manual invocation needed, though you can also name a skill explicitly (e.g. *"Use the Infeara CFO skill to…"*).
 
@@ -36,6 +38,20 @@ Each skill is a folder containing a `SKILL.md` with YAML frontmatter (`name` + `
 1. **Automatic:** Claude reads each skill's `description` and loads the matching skill when your request fits. Example: *"Build a Google Ads plan for our cloud services"* → loads `infeara-digital-marketing-expert`.
 2. **Explicit:** Name the skill: *"Use infeara-cfo to review this pricing model."*
 3. **Chained:** Skills cross-reference each other (see "Working With Other Infeara Skills" in each file). Example: CEO strategy → CFO numbers → CTO feasibility → COO delivery plan.
+
+## Company context & knowledge base
+
+Every `SKILL.md` carries a `## Company Context` block: who Infeara Technologies is, [www.infeara.com](https://www.infeara.com), the **Assess → Stabilise → Operate → Improve** method, and the rule that company facts come from the knowledge base rather than from imagination. That keeps a skill correct even when it is installed standalone in another project.
+
+| Source | What it holds |
+|---|---|
+| [`../knowledge-base/company-profile.md`](../knowledge-base/company-profile.md) | Verified facts from www.infeara.com: service catalogue, SLA severity model, exclusions, pricing approach, industries, claims policy, voice & tone |
+| [`../knowledge-base/brand/`](../knowledge-base/brand/) | Letterhead, logo and CEO signature image for document preparation |
+| [`../knowledge-base/templates/`](../knowledge-base/templates/) | Document shells a skill fills in |
+| [`../knowledge-base/documents/`](../knowledge-base/documents/) | Redacted company records: policies, certificates, brochures |
+| [`../knowledge-base/references/`](../knowledge-base/references/) | Sourced numbers: SLA schedules, rate cards, glossary |
+
+When a skill drafts anything client-facing it must use the published service names and obey the claims policy (no borrowed logos, invented figures, unearned certifications or unpermitted testimonials). Anything unverified is marked `[TO CONFIRM]` instead of guessed.
 
 ## Install
 
@@ -74,7 +90,12 @@ skills/                      # Canonical skills (edit here)
 .claude/skills/              # Mirror for Claude Code auto-discovery (do not edit separately)
   infeara-ceo/SKILL.md
   …
+knowledge-base/              # Company facts, brand assets, templates, references
+  company-profile.md         # Verified facts from www.infeara.com
+  brand/  templates/  documents/  references/
+docs/images/                 # Diagrams used by the READMEs
 scripts/install-skills.sh    # Installer for other projects / personal folder
+scripts/build-agent-diagram.py   # Regenerates docs/images/agent-workflow.png
 CLAUDE.md                    # Routing guide for Claude in this repo
 ```
 
@@ -86,7 +107,8 @@ CLAUDE.md                    # Routing guide for Claude in this repo
 Every `SKILL.md` follows the same structure so Claude can load them efficiently:
 
 - **Frontmatter:** `name` (matches folder) + trigger-rich `description`
-- **Role / When to Use / Core Expertise:** who the persona is and when to invoke it
+- **Role / Company Context:** who the persona is, plus the verified company facts it must respect
+- **When to Use / Core Expertise:** when to invoke it and what it knows
 - **Operating Principles + Playbooks:** how the persona works, with templates
 - **Deliverables + Quality Checklist:** what to produce and how to verify it
 - **Working With Other Infeara Skills + Guardrails:** handoffs and safety limits
