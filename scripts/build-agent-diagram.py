@@ -70,7 +70,7 @@ def elbow_down(x1, y1, x2, y2, midy, colour=ARROW):
 
 # ── header ────────────────────────────────────────────────────────────────
 text(60, 40, "How the Infeara Agent Works", BOLD, 40, NAVY)
-text(62, 96, "Infeara Technologies  ·  www.infeara.com  —  22 Claude Agent Skills, "
+text(62, 96, "Infeara Technologies  ·  www.infeara.com  —  23 Claude Agent Skills, "
              "one knowledge base, one delivery path", REG, 18, MUTED)
 line(60, 132, 1640, 132, BORDER, 2)
 
@@ -82,10 +82,10 @@ rrect(*PA, SKILL_BG, SKILL_BD)
 rrect(*PB, KB_BG, KB_BD)
 
 text(PA[0] + 24, PA[1] + 22, "SKILLS LIBRARY", BOLD, 15, ACCENT)
-text(PA[0] + 24, PA[1] + 48, "22 persona skills — skills/<name>/SKILL.md", BOLD, 19, NAVY)
+text(PA[0] + 24, PA[1] + 48, "23 persona skills — skills/<name>/SKILL.md", BOLD, 19, NAVY)
 groups = [
     ("Executive", "CEO · CFO · CTO · COO · Founder · Co-founder"),
-    ("Go-to-market", "Marketing · Sales · Digital Marketing · Content"),
+    ("Go-to-market", "CMO · Marketing · Sales · Digital Mktg · Content"),
     ("Technology", "R&D · Cloud · DevOps · Server · Network · Cyber Security"),
     ("Assurance", "Lead Auditor · CISO Auditor · Compliance · Legal"),
     ("Operations", "Client Success · Business & Management"),

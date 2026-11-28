@@ -2,7 +2,7 @@
 
 **Infeara Technologies** — managed IT, cybersecurity, cloud and datacenter services from Chennai, Tamil Nadu, India · [www.infeara.com](https://www.infeara.com)
 
-22 Claude Agent Skills (Agent Skills open standard) covering Infeara's executive, go-to-market, finance, technology, operations, audit, security, legal, and content functions. Every skill embeds a `## Company Context` section, so it stays factually correct about the company even when installed standalone into another project.
+23 Claude Agent Skills (Agent Skills open standard) covering Infeara's executive, go-to-market, finance, technology, operations, audit, security, legal, and content functions. Every skill embeds a `## Company Context` section, so it stays factually correct about the company even when installed standalone into another project.
 
 Each skill is a folder containing a `SKILL.md` with YAML frontmatter (`name` + `description`) and a focused playbook. Claude auto-discovers skills by matching the `description` against the user's request — no manual invocation needed, though you can also name a skill explicitly (e.g. *"Use the Infeara CFO skill to…"*).
 
@@ -32,6 +32,7 @@ Each skill is a folder containing a `SKILL.md` with YAML frontmatter (`name` + `
 | 20 | `infeara-cofounder` | Co-founder | 45+ yrs | Co-founder roles, equity, partnerships, conflict |
 | 21 | `infeara-digital-marketing-expert` | Digital Marketing Expert | 49+ yrs | Google Ads & Meta Ads, PPC, ROAS, paid media |
 | 22 | `infeara-content-creator-expert` | Content Creator Expert | 38+ yrs | Blogs, social, video scripts, newsletters |
+| 23 | `infeara-cmo` | Chief Marketing Officer | 45+ yrs | Marketing strategy, brand, budget, org, marketing ROI |
 
 ## How Claude uses these skills
 
@@ -62,7 +63,7 @@ Skills are mirrored to `.claude/skills/` so Claude Code in this repo discovers t
 ### Claude Code (any other project)
 
 ```bash
-# Install all 22 skills to your personal Claude skills folder
+# Install all 23 skills to your personal Claude skills folder
 ./scripts/install-skills.sh
 
 # Or install to a specific project only
@@ -86,7 +87,7 @@ Copy any skill folder into your agent's skills directory — the `SKILL.md` form
 skills/                      # Canonical skills (edit here)
   infeara-ceo/SKILL.md
   infeara-cfo/SKILL.md
-  … (22 skills)
+  … (23 skills)
 .claude/skills/              # Mirror for Claude Code auto-discovery (do not edit separately)
   infeara-ceo/SKILL.md
   …
