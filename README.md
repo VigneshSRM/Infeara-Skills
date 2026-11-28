@@ -2,25 +2,25 @@
 
 **Infeara Technologies** — managed IT, cybersecurity, cloud and datacenter services from Chennai, Tamil Nadu, India · **[www.infeara.com](https://www.infeara.com)**
 
-23 Claude Agent Skills covering Infeara's executive, go-to-market, finance, technology, operations, audit, security, legal, and content functions — from CEO and Founder (38–45+ years) to Google Ads & Meta Ads (49+ years). Every skill carries the company's real context: service names, delivery method and the claims policy published on [www.infeara.com](https://www.infeara.com).
+24 Claude Agent Skills covering Infeara's executive, go-to-market, finance, technology, operations, audit, security, legal, and content functions — from CEO and Founder (38–45+ years) to Google Ads & Meta Ads (49+ years). Every skill carries the company's real context: service names, delivery method and the claims policy published on [www.infeara.com](https://www.infeara.com).
 
-![How the Infeara Agent works: a request is matched and routed to one of 23 persona skills, the persona is grounded in the Infeara knowledge base, and the deliverable is checked against guardrails before it is produced.](docs/images/agent-workflow.png)
+![How the Infeara Agent works: a request is matched and routed to one of 24 persona skills, the persona is grounded in the Infeara knowledge base, and the deliverable is checked against guardrails before it is produced.](docs/images/agent-workflow.png)
 
 ## Quick start
 
 - **Using Claude Code in this repo?** Skills are already wired via `.claude/skills/` — just ask (e.g. *"Use the Infeara CFO skill to review this pricing model"*).
-- **Using Claude Code elsewhere?** Run `./scripts/install-skills.sh` to install all 23 skills to `~/.claude/skills/`. Each installed skill is self-contained — it already knows it works for Infeara Technologies, and it will look for `knowledge-base/` facts when producing documents.
+- **Using Claude Code elsewhere?** Run `./scripts/install-skills.sh` to install all 24 skills to `~/.claude/skills/`. Each installed skill is self-contained — it already knows it works for Infeara Technologies, and it will look for `knowledge-base/` facts when producing documents.
 - **Using Claude.ai?** Upload any skill folder as a zip (must contain `SKILL.md`) via Settings → Capabilities → Skills.
 - **Preparing a company document?** Read [`knowledge-base/company-profile.md`](knowledge-base/company-profile.md) first and take letterhead / logo / CEO signature from [`knowledge-base/brand/`](knowledge-base/brand/).
 
 ## Skills
 
-See [`skills/README.md`](skills/README.md) for the full catalog of all 23 skills, routing table, and install instructions.
+See [`skills/README.md`](skills/README.md) for the full catalog of all 24 skills, routing table, and install instructions.
 
 | Area | Skills |
 |---|---|
 | Executive | CEO, CFO, CTO, COO, Founder, Co-founder |
-| Go-to-market | CMO, Marketing, Sales, Digital Marketing (Google/Meta Ads), Content Creator |
+| Go-to-market | CMO, Marketing, Sales, Digital Marketing (Google/Meta Ads), SEO/AEO, Content Creator |
 | Technology | R&D, Cloud Associate, DevOps, Server Admin, Network Admin, Cyber Security |
 | Assurance | Lead Auditor, CISO Auditor, Compliance Manager, Legal |
 | Operations | Client Success Manager, Business & Management |
@@ -128,7 +128,7 @@ Company ground truth and the assets used to prepare documents. See [`knowledge-b
 ## Layout
 
 ```
-skills/                  # Canonical skills — edit here (23 × SKILL.md)
+skills/                  # Canonical skills — edit here (24 × SKILL.md)
 .claude/skills/          # Mirror for Claude Code auto-discovery
 knowledge-base/          # Company facts + brand assets + templates (see above)
 docs/images/             # Diagrams used by the READMEs

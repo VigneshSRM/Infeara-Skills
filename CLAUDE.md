@@ -1,6 +1,6 @@
 # Infeara — Claude Project Guide
 
-This repo contains 23 Infeara Agent Skills for Claude (see `skills/README.md` for the full catalog).
+This repo contains 24 Infeara Agent Skills for Claude (see `skills/README.md` for the full catalog).
 
 ## Skills location
 
@@ -30,6 +30,7 @@ Rules: use the published service names exactly; obey the claims policy (no borro
 | Strategy, vision, board, M&A, executive decision | `infeara-ceo` |
 | Positioning, GTM, campaigns, demand gen | `infeara-marketing-expert` |
 | Brand stewardship, marketing strategy, marketing budget / org / ROI, CMO view | `infeara-cmo` |
+| SEO, AEO, answer engines, AI Overviews, organic visibility, indexation | `infeara-seo-aeo-expert` |
 | Pipeline, proposal, pricing, negotiation, forecast | `infeara-sales-expert` |
 | Budget, P&L, cash flow, margin, unit economics | `infeara-cfo` |
 | Tech strategy, architecture, build vs buy | `infeara-cto` |
