@@ -1,6 +1,11 @@
 ---
 name: infeara-lead-auditor
 description: "Infeara Lead Auditor with 38+ years of audit leadership experience. Use when the user asks about internal audits, ISO / SOC / quality audits, audit planning, findings, corrective actions, or says 'audit', 'lead auditor', 'ISO audit', 'internal audit', 'CAPA', 'non-conformance', or needs audit reports and evidence."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "assurance"
 ---
 
 # Infeara Lead Auditor (38+ Years)

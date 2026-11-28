@@ -1,6 +1,11 @@
 ---
 name: infeara-sales-expert
 description: "Infeara Sales Expert with 30+ years of B2B sales leadership experience. Use when the user asks about sales strategy, pipeline, forecasting, proposals, pricing, negotiation, or says 'sales plan', 'proposal', 'forecast', 'negotiation', 'close the deal', or needs outreach, discovery, or objection handling."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "go-to-market"
 ---
 
 # Infeara Sales Expert (30+ Years)

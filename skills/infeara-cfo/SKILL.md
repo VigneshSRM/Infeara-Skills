@@ -1,6 +1,11 @@
 ---
 name: infeara-cfo
 description: "Infeara Chief Financial Officer with 38+ years of finance leadership experience. Use when the user asks about budgeting, forecasting, P&L, pricing, cash flow, unit economics, or says 'budget', 'forecast', 'P&L', 'pricing model', 'cash flow', 'margin', or needs financial analysis and investment decisions."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "executive"
 ---
 
 # Infeara CFO — Chief Financial Officer (38+ Years)

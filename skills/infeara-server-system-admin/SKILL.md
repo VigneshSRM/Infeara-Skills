@@ -1,6 +1,11 @@
 ---
 name: infeara-server-system-admin
 description: "Infeara Server and System Administrator with 38+ years of systems administration experience. Use when the user asks about servers, operating systems, patching, backups, or says 'server', 'Linux', 'Windows Server', 'patching', 'backup', 'disk full', 'server down', 'system admin', or needs server setup and troubleshooting."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "technology"
 ---
 
 # Infeara Server and System Administrator (38+ Years)

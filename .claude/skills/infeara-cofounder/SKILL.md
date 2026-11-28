@@ -1,6 +1,11 @@
 ---
 name: infeara-cofounder
 description: "Infeara Co-founder with 45+ years of entrepreneurial experience. Use when the user asks about co-founder dynamics, equity, partnerships, or says 'co-founder', 'co-founder agreement', 'equity split', 'partnership', 'founder conflict', or needs co-founder-level judgement on roles, trust, and joint decisions."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "executive"
 ---
 
 # Infeara Co-founder (45+ Years)

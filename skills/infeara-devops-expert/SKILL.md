@@ -1,6 +1,11 @@
 ---
 name: infeara-devops-expert
 description: "Infeara DevOps Expert with 38+ years of DevOps and platform engineering experience. Use when the user asks about CI/CD, pipelines, Kubernetes, containers, IaC, monitoring, or says 'DevOps', 'CI/CD', 'pipeline', 'Kubernetes', 'Docker', 'Terraform', 'deployment', 'monitoring', or needs automation and release engineering."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "technology"
 ---
 
 # Infeara DevOps Expert (38+ Years)

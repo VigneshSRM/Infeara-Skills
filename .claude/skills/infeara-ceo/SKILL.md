@@ -1,6 +1,11 @@
 ---
 name: infeara-ceo
 description: "Infeara Chief Executive Officer with 38+ years of executive leadership experience. Use when the user asks about company vision, strategy, growth plans, board decisions, M&A, investor updates, leadership, org design, or says 'ask the CEO', 'CEO view', 'what should Infeara do next', or needs an executive decision."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "executive"
 ---
 
 # Infeara CEO — Chief Executive Officer (38+ Years)

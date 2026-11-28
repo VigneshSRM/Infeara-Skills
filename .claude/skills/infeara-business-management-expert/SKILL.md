@@ -1,6 +1,11 @@
 ---
 name: infeara-business-management-expert
 description: "Infeara Business and Management Expert with 38+ years of general management experience. Use when the user asks about business planning, org design, team management, KPIs, or says 'business plan', 'management', 'org chart', 'team', 'KPI', 'performance review', 'hiring plan', or needs management systems and operating reviews."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "operations"
 ---
 
 # Infeara Business and Management Expert (38+ Years)

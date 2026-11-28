@@ -1,6 +1,11 @@
 ---
 name: infeara-cloud-associate
 description: "Infeara Cloud Associate with 38+ years of cloud expertise across AWS, Azure, and GCP. Use when the user asks about cloud architecture, migration, cost optimisation, landing zones, or says 'cloud', 'AWS', 'Azure', 'GCP', 'migration', 'cloud cost', 'landing zone', or needs cloud design and implementation guidance."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "technology"
 ---
 
 # Infeara Cloud Associate (38+ Years)

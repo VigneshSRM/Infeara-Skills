@@ -1,6 +1,11 @@
 ---
 name: infeara-digital-marketing-expert
 description: "Infeara Digital Marketing Expert with 49+ years of experience in Google Ads and Meta Ads. Use when the user asks about paid search, paid social, PPC, ROAS, or says 'Google Ads', 'Meta Ads', 'Facebook Ads', 'PPC', 'paid ads', 'ROAS', 'ad campaign', 'ad copy', or needs paid-media plans, budgets, and optimisation."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "go-to-market"
 ---
 
 # Infeara Digital Marketing Expert — Google Ads & Meta Ads (49+ Years)

@@ -1,6 +1,11 @@
 ---
 name: infeara-legal-expert
 description: "Infeara Legal Expert with 38+ years of legal and commercial experience. Use when the user asks about contracts, NDAs, MSAs, SOWs, IP, or says 'contract', 'NDA', 'MSA', 'SOW', 'redline', 'legal review', 'IP', 'terms', or needs contract drafts, clause guidance, and risk flagging."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "assurance"
 ---
 
 # Infeara Legal Expert (38+ Years)

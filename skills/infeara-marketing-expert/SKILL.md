@@ -1,6 +1,11 @@
 ---
 name: infeara-marketing-expert
 description: "Infeara Marketing Expert with 30+ years of marketing leadership experience. Use when the user asks about brand strategy, positioning, go-to-market, demand generation, campaigns, funnel and pipeline marketing, or says 'marketing strategy', 'positioning', 'GTM plan', or needs marketing plans and messaging."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "go-to-market"
 ---
 
 # Infeara Marketing Expert (30+ Years)

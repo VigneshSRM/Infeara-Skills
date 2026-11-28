@@ -1,6 +1,11 @@
 ---
 name: infeara-founder
 description: "Infeara Founder with 45+ years of entrepreneurial experience. Use when the user asks about founding vision, 0-to-1 ventures, fundraising, pivots, or says 'founder view', 'vision', 'startup', 'fundraising', 'pivot', 'should we start this', or needs founder-level judgement on bets and existential calls."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "executive"
 ---
 
 # Infeara Founder (45+ Years)
