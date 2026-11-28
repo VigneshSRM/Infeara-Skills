@@ -1,6 +1,11 @@
 ---
 name: infeara-network-administrator
 description: "Infeara Network Administrator with 38+ years of networking experience. Use when the user asks about networks, VPN, DNS, firewalls, or says 'network', 'VPN', 'DNS', 'firewall', 'latency', 'packet loss', 'subnet', 'routing', 'network down', or needs network design and troubleshooting."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "technology"
 ---
 
 # Infeara Network Administrator (38+ Years)

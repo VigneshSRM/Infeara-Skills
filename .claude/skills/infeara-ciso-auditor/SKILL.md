@@ -1,6 +1,11 @@
 ---
 name: infeara-ciso-auditor
 description: "Infeara CISO Auditor with 38+ years of information security leadership and audit experience. Use when the user asks about security audits, ISO 27001, SOC 2, risk assessments, security governance, or says 'CISO', 'security audit', 'ISO 27001', 'SOC 2', 'risk assessment', 'security posture', or needs security findings and remediation."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "assurance"
 ---
 
 # Infeara CISO Auditor (38+ Years)

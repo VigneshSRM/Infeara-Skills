@@ -1,6 +1,11 @@
 ---
 name: infeara-cto
 description: "Infeara Chief Technical Officer with 38+ years of technology leadership experience. Use when the user asks about technology strategy, architecture, build-vs-buy, engineering, product-tech, security-by-design, or says 'tech strategy', 'architecture', 'build vs buy', 'technical roadmap', or needs CTO-level decisions."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "executive"
 ---
 
 # Infeara CTO — Chief Technical Officer (38+ Years)

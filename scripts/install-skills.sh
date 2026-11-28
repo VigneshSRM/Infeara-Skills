@@ -15,15 +15,42 @@ SRC="$REPO_ROOT/skills"
 DEST="$HOME/.claude/skills"
 SKILL=""
 
+# Agent identity — shown at install time and by `--version`, so the website
+# and developer are always listed alongside the installed agent.
+AGENT_NAME="Infeara Agent Skills"
+AGENT_VERSION="1.0.0"
+AGENT_DEVELOPER="Vignesh M - Infeara Technologies"
+AGENT_CATEGORY="Business & IT operations"
+AGENT_WEBSITE="https://www.infeara.com"
+
+banner() {
+  echo "$AGENT_NAME v$AGENT_VERSION"
+  echo "  Developer : $AGENT_DEVELOPER"
+  echo "  Category  : $AGENT_CATEGORY"
+  echo "  Website   : $AGENT_WEBSITE"
+  echo "  Target    : $DEST"
+  echo
+}
+
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --project) DEST="$2/.claude/skills"; shift 2 ;;
     --skill)   SKILL="$2"; shift 2 ;;
+    -v|--version)
+      echo "$AGENT_NAME v$AGENT_VERSION"
+      echo "  Developer : $AGENT_DEVELOPER"
+      echo "  Category  : $AGENT_CATEGORY"
+      echo "  Website   : $AGENT_WEBSITE"
+      exit 0 ;;
     -h|--help)
-      sed -n '2,8p' "$0"; exit 0 ;;
+      sed -n '2,8p' "$0"
+      echo "   $AGENT_NAME v$AGENT_VERSION | $AGENT_DEVELOPER | $AGENT_WEBSITE"
+      exit 0 ;;
     *) echo "Unknown argument: $1" >&2; exit 1 ;;
   esac
 done
+
+banner
 
 if [[ ! -d "$SRC" ]]; then
   echo "Skills source not found: $SRC" >&2; exit 1

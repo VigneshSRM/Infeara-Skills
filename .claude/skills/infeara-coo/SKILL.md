@@ -1,6 +1,11 @@
 ---
 name: infeara-coo
 description: "Infeara Chief Operating Officer with 38+ years of operations leadership experience. Use when the user asks about operations, delivery, process improvement, capacity, quality, or says 'operations plan', 'delivery plan', 'SOP', 'process', 'capacity', 'project delivery', or needs execution and scale-up."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "executive"
 ---
 
 # Infeara COO — Chief Operating Officer (38+ Years)

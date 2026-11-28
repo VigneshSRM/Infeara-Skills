@@ -1,6 +1,11 @@
 ---
 name: infeara-cyber-security-expert
 description: "Infeara Cyber Security Expert with 38+ years of cybersecurity experience. Use when the user asks about threats, vulnerabilities, incident response, penetration testing, or says 'cyber security', 'vulnerability', 'penetration test', 'phishing', 'malware', 'incident response', 'threat', or needs security hardening and defence."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "technology"
 ---
 
 # Infeara Cyber Security Expert (38+ Years)

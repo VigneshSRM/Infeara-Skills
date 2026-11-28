@@ -1,6 +1,11 @@
 ---
 name: infeara-client-success-manager
 description: "Infeara Client Success Manager with 38+ years of client success experience. Use when the user asks about onboarding, retention, renewals, expansion, health scores, or says 'client success', 'onboarding', 'retention', 'renewal', 'churn risk', 'QBR', or needs account plans and escalation handling."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "operations"
 ---
 
 # Infeara Client Success Manager (38+ Years)

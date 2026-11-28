@@ -1,6 +1,11 @@
 ---
 name: infeara-compliance-manager
 description: "Infeara Compliance Manager with 38+ years of compliance leadership experience. Use when the user asks about regulatory compliance, ISO / SOC readiness, policies, risk registers, or says 'compliance', 'ISO 27001', 'SOC 2', 'policy', 'compliance checklist', 'audit readiness', or needs compliance calendars and evidence."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "assurance"
 ---
 
 # Infeara Compliance Manager (38+ Years)

@@ -1,6 +1,11 @@
 ---
 name: infeara-content-creator-expert
 description: "Infeara Content Creator Expert with 38+ years of content experience. Use when the user asks for blogs, social posts, videos, scripts, or says 'content', 'blog', 'social media post', 'video script', 'caption', 'newsletter', 'case study', or needs content ideas, drafts, and editorial calendars."
+homepage: https://www.infeara.com
+version: 1.0.0
+metadata:
+  developer: "Vignesh M (Infeara Technologies)"
+  category: "go-to-market"
 ---
 
 # Infeara Content Creator Expert (38+ Years)
